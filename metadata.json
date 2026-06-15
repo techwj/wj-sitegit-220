@@ -1,0 +1,70 @@
+{
+  "siteId": "remote-sales-e-signature",
+  "generatedAt": "2026-06-12T16:23:59.805004",
+  "categories": [
+    "beginner-remote-sales-e-signature",
+    "advanced-remote-sales-e-signature",
+    "tips-remote-sales-e-signature",
+    "history-remote-sales-e-signature",
+    "trending-remote-sales-e-signature",
+    "tutorials-remote-sales-e-signature"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-remote-sales-e-signature",
+      "category_name": "Beginner Remote Sales E-Signature"
+    },
+    {
+      "category_slug": "advanced-remote-sales-e-signature",
+      "category_name": "Advanced Remote Sales E-Signature"
+    },
+    {
+      "category_slug": "tips-remote-sales-e-signature",
+      "category_name": "Remote Sales E-Signature Tips"
+    },
+    {
+      "category_slug": "history-remote-sales-e-signature",
+      "category_name": "Remote Sales E-Signature History"
+    },
+    {
+      "category_slug": "trending-remote-sales-e-signature",
+      "category_name": "Trending Remote Sales E-Signature"
+    },
+    {
+      "category_slug": "tutorials-remote-sales-e-signature",
+      "category_name": "Remote Sales E-Signature Tutorials"
+    }
+  ],
+  "articleCount": 108,
+  "design": {
+    "site_id": "remote-sales-e-signature",
+    "color_scheme": {
+      "name": "Sunset Rose",
+      "primary": "#be123c",
+      "secondary": "#fb7185",
+      "accent": "#fda4af",
+      "background": "#fff1f2",
+      "text": "#881337",
+      "light": "#ffe4e6"
+    },
+    "font": {
+      "name": "Montserrat",
+      "family": "'Montserrat', sans-serif",
+      "import": "@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');"
+    },
+    "layout": "minimal",
+    "border_radius": "8px",
+    "box_shadow": "none",
+    "article_card_style": "card",
+    "header_style": "classic",
+    "footer_style": "standard",
+    "modules": [
+      "social-links",
+      "recent-comments",
+      "trending-articles",
+      "featured-section"
+    ],
+    "site_title": "Remote Sales E-Signature Central",
+    "articles_per_row": 1
+  }
+}
